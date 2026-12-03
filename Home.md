@@ -8,3 +8,5 @@ Welcome to the my-portfolio wiki!
 
 ## Структура
 - index.html — главная страница
+
+[Развёртывание](Deployment)
